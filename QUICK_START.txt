@@ -1,0 +1,42 @@
+========================================
+   APP DIRECT WORKSHOP - QUICK START
+========================================
+
+CURRENT STATUS:
+--------------
+✅ Frontend: RUNNING at http://localhost:3000
+⚠️  Backend: NEEDS GO INSTALLATION
+
+TO COMPLETE SETUP:
+------------------
+1. Install Go:
+   - Download: https://go.dev/dl/
+   - Install: go1.21.x.windows-amd64.msi
+   - Restart PowerShell after installation
+
+2. Start Backend:
+   cd backend
+   go mod download
+   go run main.go
+
+3. Access Application:
+   - Frontend: http://localhost:3000
+   - Backend API: http://localhost:8080
+
+VERIFICATION:
+-------------
+- Frontend: http://localhost:3000 (already running)
+- Backend Health: curl http://localhost:8080/api/health
+- Admin Login: Password is "admin123"
+
+ENVIRONMENT:
+------------
+- Frontend Port: 3000
+- Backend Port: 8080
+- Admin Password: admin123
+- Collection ID: varad.borude
+
+========================================
+
+
+
